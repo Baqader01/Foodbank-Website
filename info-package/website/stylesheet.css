@@ -19,7 +19,7 @@ body {
 /* === Header Layout === */
 header {
   display: grid;
-  grid-template-columns: 1fr 1fr 1fr; /* logo | title | nav */
+  grid-template-columns: 1fr 1fr 1fr;
   align-items: center;
   justify-items: center;
   background-color: #487d59;
@@ -96,6 +96,14 @@ p, dl {
   margin-bottom: 1rem;
 }
 
+#main-content img
+{
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
 /* Definition list (opening times) */
 dl dt {
   font-weight: 600;
@@ -103,6 +111,35 @@ dl dt {
 dl dd {
   margin-left: 1rem;
   margin-bottom: 0.5rem;
+}
+
+#volunteer {
+  max-width: 900px;
+  margin: 3rem auto;
+  padding: 0 1rem;
+  text-align: center;
+}
+
+.volunteer img {
+  width: 260px;
+  height: 300px;   
+  object-fit: contain ;
+  border-radius: 8px;
+}
+
+.cta-button {
+  display: inline-block;
+  background-color: #487d59;
+  color: white;
+  padding: 0.8rem 1.5rem;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  margin-top: 1rem;
+}
+
+.cta-button:hover {
+  background-color: #356849;
 }
 
 /* === Footer === */
