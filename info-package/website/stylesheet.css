@@ -16,7 +16,7 @@ body {
   background-color: #fafafa;
 }
 
-/* === Header Layout === */
+/* === Header === */
 header {
   display: grid;
   grid-template-columns: 1fr 1fr 1fr;
@@ -24,16 +24,14 @@ header {
   background-color: #487d59;
   color: #fff;
   padding: 1rem 2rem;
-  text-align: center;
   gap: 1rem;
+  text-align: center;
 }
 
-/* Logo */
 header .logo img {
   width: 180px;
 }
 
-/* Title + Tagline */
 header .title {
   display: flex;
   flex-direction: column;
@@ -80,30 +78,30 @@ main {
   padding: 0 1rem;
 }
 
-h2, h3 {
+h2,
+h3 {
   color: #356859;
   margin-bottom: 0.8rem;
 }
 
-p, dl {
+p,
+dl {
   margin-bottom: 1rem;
 }
 
-#main-content img
-{
+/* Main images */
+#main-content img {
   width: 100%;
-  height: auto;
   border-radius: 8px;
 }
 
-/* Definition list*/
+/* Opening Times */
 dl {
   display: grid;
   grid-template-columns: max-content auto;
   column-gap: 40px;
 }
 
-/* Definition list*/
 .opening-times {
   background: #e9eee9;
   padding: 1rem 1.5rem;
@@ -112,6 +110,7 @@ dl {
   margin-top: 1rem;
 }
 
+/* Carousel */
 .carousel {
   display: flex;
   overflow-x: auto;
@@ -121,31 +120,31 @@ dl {
 }
 
 .carousel img {
-  flex: 0 0 80%; 
+  flex: 0 0 80%;
   scroll-snap-align: center;
   border-radius: 10px;
   object-fit: cover;
   height: 260px;
 }
 
-#info{
-  padding: 2rem 0rem;
+#info {
+  padding: 2rem 0;
 }
 
-/* Volunteer */
+/* === Volunteer Section === */
 #volunteer {
   max-width: 900px;
-  margin: 0rem auto;
+  margin: 0 auto;
   padding: 1rem;
   text-align: center;
 }
 
 #volunteer img {
   width: 80%;
-  height: auto;   
   border-radius: 8px;
 }
 
+/* Buttons */
 .button {
   display: inline-block;
   background-color: #487d59;
@@ -161,7 +160,7 @@ dl {
   background-color: #356849;
 }
 
-/* Testemonials */
+/* === Testimonials === */
 .testimonials {
   max-width: 900px;
   margin: 1.5rem auto;
@@ -233,7 +232,6 @@ footer a:focus-visible {
 @media (max-width: 600px) {
   header {
     grid-template-columns: 1fr;
-    text-align: center;
   }
 
   header .logo img {
